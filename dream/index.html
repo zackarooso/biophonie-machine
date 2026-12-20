@@ -287,14 +287,15 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 <text class="cap" x="180" y="330" text-anchor="middle">infinite branches · one route lit</text>
 </svg>
 </div>
-<div class="art"><div class="room">ROOM TWO · IN THE ROOM · ABOUT 150 PEOPLE</div>
-<svg id="treeRoom" viewBox="0 0 360 330" role="img" aria-label="The tree room from above at an angle: the great tree rises from a mossy island in the centre, its canopy spreading overhead, and about 150 people lie on futons radiating out from it like spokes, heads toward the trunk">
+<div class="art mirrorArt" id="mirrorPanel" role="button" tabindex="0" aria-label="Room two in the room: tap to unfold the mirrored ceiling"><div class="room">ROOM TWO · IN THE ROOM · ABOUT 150 PEOPLE</div>
+<svg id="treeRoom" viewBox="0 -40 360 370" role="img" aria-label="The tree room from above at an angle: the great tree rises from a mossy island in the centre, its canopy spreading overhead, and about 150 people lie on futons radiating out from it like spokes, heads toward the trunk">
 <defs>
 <radialGradient id="floorT" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2a1a12"/><stop offset=".7" stop-color="#120b08"/><stop offset="1" stop-color="#000"/></radialGradient>
 <radialGradient id="underGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2c14e" stop-opacity=".22"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
 <radialGradient id="mossG" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#3b4a26"/><stop offset="1" stop-color="#151a0d"/></radialGradient>
-</defs>
-<rect width="360" height="330" fill="#000"/>
+<filter id="silver"><feColorMatrix type="matrix" values=".55 .25 .2 0 .02  .5 .3 .2 0 .03  .5 .3 .3 0 .05  0 0 0 1 0"/><feGaussianBlur stdDeviation=".5"/></filter>
+<linearGradient id="mirrorFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".85"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<rect x="-10" y="-400" width="380" height="800" fill="#000"/><g id="mirrorRefl" transform="translate(0,25) scale(1,0.001) translate(0,-25)" opacity="0"><g transform="translate(0,50) scale(1,-1)" filter="url(#silver)" opacity=".55"><ellipse cx="180" cy="236" rx="190" ry="70" fill="url(#floorT)"/><ellipse cx="180" cy="236" rx="186" ry="66" fill="none" stroke="#4a3624" stroke-width=".6"/><use href="#crowdTBack"/><ellipse cx="180" cy="236" rx="34" ry="11" fill="url(#mossG)" stroke="#6a7a3a" stroke-width=".6"/><use href="#branchesR"/><use href="#tipsR"/><use href="#pathsR"/><use href="#sparkR"/><use href="#crowdT"/></g><rect x="-10" y="-280" width="380" height="120" fill="url(#mirrorFade)"/></g><line x1="10" y1="25" x2="350" y2="25" stroke="#f2c14e" stroke-width="1.1" opacity=".9"/><line x1="10" y1="25" x2="350" y2="25" stroke="#f2c14e" stroke-width="6" opacity=".18"/><text id="mirrorHint" class="cap" x="180" y="14" text-anchor="middle">the ceiling is a mirror · tap to look up</text>
 <ellipse cx="180" cy="236" rx="190" ry="70" fill="url(#floorT)"/>
 <ellipse cx="180" cy="236" rx="186" ry="66" fill="none" stroke="#4a3624" stroke-width=".6"/>
 <ellipse cx="180" cy="236" rx="160" ry="62" fill="url(#underGlow)" class="pulse"/>
@@ -306,20 +307,6 @@ td:first-child{font-family:var(--caps);letter-spacing:.22em;font-size:12px;white
 <circle id="sparkR" r="9" fill="url(#spark)" opacity="0"/>
 <g id="crowdT"></g><g class="fogLayer"><ellipse class="fogd" style="animation-duration:30s;animation-delay:-5s" cx="180" cy="236" rx="190" ry="40" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:26s;animation-delay:-12s" cx="90" cy="250" rx="140" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:34s;animation-delay:-3s" cx="280" cy="244" rx="140" ry="26" fill="url(#fogG)"/><ellipse class="fogd" style="animation-duration:40s;animation-delay:-16s" cx="180" cy="180" rx="170" ry="50" fill="url(#fogWarm)"/><ellipse class="fogd" style="animation-duration:24s;animation-delay:-9s" cx="180" cy="262" rx="170" ry="24" fill="url(#fogG)"/></g>
 <text class="cap" x="180" y="322" text-anchor="middle">lying in a ring beneath the canopy · to scale</text>
-</svg>
-</div>
-<div class="art mirrorArt" id="mirrorPanel" role="button" tabindex="0" aria-label="The dream mirror: click to unfold the mirrored ceiling">
-<span class="room">room two · the dream mirror</span>
-<svg id="mirrorRoom" viewBox="0 -40 360 380" preserveAspectRatio="xMidYMid meet">
-<defs><filter id="silver"><feColorMatrix type="matrix" values=".55 .25 .2 0 .02  .5 .3 .2 0 .03  .5 .3 .3 0 .05  0 0 0 1 0"/><feGaussianBlur stdDeviation=".5"/></filter>
-<linearGradient id="mirrorFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".85"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
-<rect x="-10" y="-400" width="380" height="800" fill="#000"/>
-<g id="mirrorRefl" transform="translate(0,25) scale(1,0.001) translate(0,-25)" opacity="0"><g transform="translate(0,50) scale(1,-1)" filter="url(#silver)" opacity=".55"><ellipse cx="180" cy="236" rx="190" ry="70" fill="url(#floorT)"/><ellipse cx="180" cy="236" rx="186" ry="66" fill="none" stroke="#4a3624" stroke-width=".6"/><use href="#crowdTBack"/><ellipse cx="180" cy="236" rx="34" ry="11" fill="url(#mossG)" stroke="#6a7a3a" stroke-width=".6"/><use href="#branchesR"/><use href="#tipsR"/><use href="#pathsR"/><use href="#sparkR"/><use href="#crowdT"/></g><rect x="-10" y="-280" width="380" height="120" fill="url(#mirrorFade)"/></g>
-<line id="mirrorLine" x1="10" y1="25" x2="350" y2="25" stroke="#f2c14e" stroke-width="1.1" opacity=".9"/>
-<line x1="10" y1="25" x2="350" y2="25" stroke="#f2c14e" stroke-width="6" opacity=".18"/>
-<text id="mirrorHint" class="cap" x="180" y="14" text-anchor="middle">the ceiling is a mirror · tap to look up</text>
-<g><ellipse cx="180" cy="236" rx="190" ry="70" fill="url(#floorT)"/><ellipse cx="180" cy="236" rx="186" ry="66" fill="none" stroke="#4a3624" stroke-width=".6"/><use href="#crowdTBack"/><ellipse cx="180" cy="236" rx="34" ry="11" fill="url(#mossG)" stroke="#6a7a3a" stroke-width=".6"/><use href="#branchesR"/><use href="#tipsR"/><use href="#pathsR"/><use href="#sparkR"/><use href="#crowdT"/></g>
-<text class="cap" x="180" y="330" text-anchor="middle">150 sleepers, looking up into themselves</text>
 </svg>
 </div>
 
@@ -827,14 +814,14 @@ const padTurn = () => {
 
 /* ---------- the dream mirror: tap to unfold the ceiling ---------- */
 {
-  const mp = $('mirrorPanel'), ms = $('mirrorRoom'), mr = $('mirrorRefl'), hint = $('mirrorHint');
+  const mp = $('mirrorPanel'), ms = $('treeRoom'), mr = $('mirrorRefl'), hint = $('mirrorHint');
   let open = false, t0 = 0, from = 0;
   const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
   const set = k => {
     const sy = Math.max(.001, k);
     mr.setAttribute('transform', `translate(0,25) scale(1,${sy}) translate(0,-25)`);
     mr.setAttribute('opacity', Math.min(1, k * 1.4));
-    const top = -40 - 240 * k; ms.setAttribute('viewBox', `0 ${top} 360 ${340 - top}`);
+    const top = -40 - 240 * k; ms.setAttribute('viewBox', `0 ${top} 360 ${330 - top}`);
   };
   const step = now => {
     const d = Math.min(1, (now - t0) / 1800), e = ease(d), k = from + ((open ? 1 : 0) - from) * e;
@@ -856,14 +843,13 @@ const jobs = [
   { node: $('treeArt'), fire: climb, rate: 2600 },
   { node: $('treeRoom'), fire: climb, rate: 2600, shared: 'tree' },
   { node: $('poolClose'), fire: drip, rate: 2600, shared: 'pool' },
-  { node: $('wakeRoom'), fire: turn, rate: 3000 },
-  { node: $('mirrorRoom'), fire: climb, rate: 2600, shared: 'tree' }
+  { node: $('wakeRoom'), fire: turn, rate: 3000 }
 ];
 window.__fire = () => { pop(); drip(); climb(); rise(); rise(); turn(); drawBraid(performance.now()); };
 const plateIO = new IntersectionObserver(es => es.forEach(e => { const j = jobs.find(q => q.node === e.target); if (j) j.vis = e.isIntersecting; }));
 jobs.forEach(j => { plateIO.observe(j.node); j.next = performance.now() + 400 + Math.random() * 1200; });
 const loop = now => {
-  const visTree = jobs[3].vis || jobs[4].vis || jobs[7].vis, visPool = jobs[2].vis || jobs[5].vis;
+  const visTree = jobs[3].vis || jobs[4].vis, visPool = jobs[2].vis || jobs[5].vis;
   for (const j of jobs) if (now > j.next) {
     const ok = j.fire === climb ? visTree : j.fire === drip ? visPool : j.vis;
     if (ok && !reduce && !document.hidden && !j.shared) j.fire();
